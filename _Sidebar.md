@@ -1,6 +1,6 @@
 ## 🌐 Pages Overview
 - **[🏠 Home](Home)**
-- **[🎯 Learnrithm Backend Redevelopment Roadmap](Learnrithm-Backend-Redevelopment-Roadmap)**
+- **[🎯 Learnrithm Backend Redevelopment Roadmap](https://github.com/learnrithmai/learnrithm-backend/wiki/%F0%9F%8E%AF-Learnrithm-Backend-Redevelopment-Roadmap)**
 - **[📅 Timeline Overview](Timeline-Overview)**
 
 ---
