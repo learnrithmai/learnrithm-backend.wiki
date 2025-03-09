@@ -16,3 +16,7 @@
 - **[1️⃣ Payment System Integration](https://github.com/learnrithmai/learnrithm-backend/wiki/%F0%9F%93%8C-Sub%E2%80%90missions-1%EF%B8%8F%E2%83%A3-Payment-System-Integration)**
 - **[2️⃣ Authentication System](https://github.com/learnrithmai/learnrithm-backend/wiki/%F0%9F%93%8C-Sub%E2%80%90missions-2%EF%B8%8F%E2%83%A3-Authentication-System)**
 - **[3️⃣ AI Model & Keyword Integration](https://github.com/learnrithmai/learnrithm-backend/wiki/%F0%9F%93%8C-Sub%E2%80%90missions-3%EF%B8%8F%E2%83%A3-AI-Model-&-Keyword-Integration)**
+
+---
+## 🔖 Tasks
+- **[3️⃣ 1st Task with new interns](https://github.com/learnrithmai/learnrithm-backend/wiki/1st-Task-with-new-interns)**
